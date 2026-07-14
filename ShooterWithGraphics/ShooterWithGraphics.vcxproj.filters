@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="main.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Font Include="..\..\..\..\..\..\Downloads\RobotoMono-Light.ttf" />
+    <Font Include="Assets\Fonts\RobotoMono-Light.ttf" />
+  </ItemGroup>
+  <ItemGroup>
+    <Media Include="Assets\Sounds\hit_alien.wav" />
+    <Media Include="Assets\Sounds\player_crash.wav" />
+    <Media Include="Assets\Sounds\shooot.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="Assets\Images\alien_rabbit.png" />
+    <Image Include="Assets\Images\player_ship.png" />
+  </ItemGroup>
+</Project>
